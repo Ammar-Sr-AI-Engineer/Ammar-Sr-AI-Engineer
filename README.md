@@ -59,8 +59,6 @@ Python · PyTorch · Hugging Face Transformers · Ultralytics YOLO · PySpark ·
 
 ## Connect
 
-For project details and code, visit my [repository portfolio](https://github.com/AmmarNasirEngr) or [get in touch through GitHub](https://github.com/Ammar-Sr-AI-Engineer).
+For project details and code, visit my (https://github.com/Ammar-Sr-AI-Engineer).
 
 ---
-
-*The projects linked above are currently hosted on my `AmmarNasirEngr` GitHub account.*
